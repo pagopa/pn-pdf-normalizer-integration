@@ -2,6 +2,7 @@
   "Parameters": {
     "RdsMinACU": "0.5",
     "RdsMaxACU" : "8",
-    "RdsEngineVersion": "14.22"
+    "RdsEngineVersion": "18.6",
+    "RdsDbClusterFamily": "aurora-postgresql18"
   }
 }
